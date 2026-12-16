@@ -21,3 +21,5 @@ Includes, in this order, after removing `[include kiauh_macros.cfg]`:
 [include filament.cfg]
 [include quality_of_life.cfg]
 ```
+
+> **Superseded (Dec 2026):** the updated versions of these macros, adapted to the EBB toolhead, Tap and chamber sensor, are in `config/` on the `qol-macros` branch. See `QOL_MACROS.md`.

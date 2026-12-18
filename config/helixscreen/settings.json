@@ -1,5 +1,18 @@
 {
   "active_printer_id": "default",
+  "color_recents": {
+    "filament": [
+      "#403100",
+      "#1A1A1A",
+      "#FFFFFF",
+      "#7F7F7F",
+      "#E53935",
+      "#FF9800",
+      "#FFEB3B",
+      "#43A047",
+      "#1E88E5"
+    ]
+  },
   "config_version": 36,
   "dark_mode": true,
   "display": {
@@ -17,6 +30,16 @@
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
     "sleep_sec": 3600
+  },
+  "filament": {
+    "favorite_ids": [
+      "chimpbot-pla",
+      "chimpbot-petg",
+      "chimpbot-abs",
+      "chimpbot-asa",
+      "chimpbot-tpu",
+      "chimpbot-pc"
+    ]
   },
   "gcode_viewer": {
     "tube_sides": 4
@@ -132,7 +155,7 @@
             "temperature_sensor Pi",
             "temperature_sensor Octopus"
           ],
-          "timestamp": "2026-12-18T02:29:23Z"
+          "timestamp": "2026-12-18T02:55:39Z"
         },
         "optional": []
       },

@@ -1,0 +1,58 @@
+{
+  "filaments": [
+    {
+      "id": "chimpbot-pla",
+      "brand": "ChimpBot",
+      "name": "PLA",
+      "type": "PLA",
+      "nozzle": 210,
+      "bed": 60,
+      "density": 1.24
+    },
+    {
+      "id": "chimpbot-petg",
+      "brand": "ChimpBot",
+      "name": "PETG",
+      "type": "PETG",
+      "nozzle": 240,
+      "bed": 80,
+      "density": 1.27
+    },
+    {
+      "id": "chimpbot-abs",
+      "brand": "ChimpBot",
+      "name": "ABS",
+      "type": "ABS",
+      "nozzle": 255,
+      "bed": 105,
+      "density": 1.04
+    },
+    {
+      "id": "chimpbot-asa",
+      "brand": "ChimpBot",
+      "name": "ASA",
+      "type": "ASA",
+      "nozzle": 260,
+      "bed": 105,
+      "density": 1.07
+    },
+    {
+      "id": "chimpbot-tpu",
+      "brand": "ChimpBot",
+      "name": "TPU",
+      "type": "TPU",
+      "nozzle": 230,
+      "bed": 50,
+      "density": 1.21
+    },
+    {
+      "id": "chimpbot-pc",
+      "brand": "ChimpBot",
+      "name": "PC",
+      "type": "PC",
+      "nozzle": 270,
+      "bed": 110,
+      "density": 1.2
+    }
+  ]
+}

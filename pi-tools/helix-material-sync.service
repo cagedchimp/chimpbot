@@ -1,0 +1,10 @@
+[Unit]
+Description=Copy HelixScreen spool material into Klipper
+After=moonraker.service
+[Service]
+User=pi
+ExecStart=/usr/bin/python3 /home/pi/chimpbot-tools/helix_material_sync.py
+Restart=always
+RestartSec=10
+[Install]
+WantedBy=multi-user.target
